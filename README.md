@@ -1,0 +1,20 @@
+# Fae Magic Seem Fixer
+
+A Dalamud plugin for Final Fantasy XIV that removes visible seams on your own character. Pick two meshes directly on your character in game, such as your head and body, and Fae Magic Seem Fixer blends the shading and textures where they meet so the join disappears. Fixes are applied through Penumbra and can be exported as a `.pmp` modpack.
+
+
+
+
+
+::Not Guarenteed to work with tattood necks
+
+## Install
+
+Add this custom plugin repository in Dalamud (`/xlsettings` → Experimental → Custom Plugin Repositories), then install Fae Magic Seem Fixer from `/xlplugins`:
+
+```
+https://raw.githubusercontent.com/serifas/FaeMagic-SeemFixer/refs/heads/main/repo.json
+```
+
+## Video
+https://github.com/user-attachments/assets/4a4329cd-10f5-49ef-b89b-d9f769d4261d

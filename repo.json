@@ -1,0 +1,30 @@
+[
+  {
+    "Author": "Lynie",
+    "Name": "Fae Magic Seam Fixer",
+    "InternalName": "FaeMagicSeamFixer",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Select two meshes directly on your own character and blend normals, tangents, diffuse and normal map texels across the seam. Applied through a Penumbra temporary mod.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/serifas/FaeMagic-SeamFixer",
+    "Tags": [
+      "modding",
+      "penumbra",
+      "textures"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Click two meshes on your character, fix the seam between them.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/serifas/FaeMagic-SeamFixer/refs/heads/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/serifas/FaeMagic-SeamFixer/refs/heads/main/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/serifas/FaeMagic-SeamFixer/refs/heads/main/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1796818775,
+    "DownloadCount": 0
+  }
+]
