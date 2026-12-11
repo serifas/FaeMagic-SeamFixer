@@ -17,4 +17,8 @@ https://raw.githubusercontent.com/serifas/FaeMagic-SeemFixer/refs/heads/main/rep
 ```
 
 ## Video
-https://github.com/user-attachments/assets/4a4329cd-10f5-49ef-b89b-d9f769d4261d
+
+
+https://github.com/user-attachments/assets/f04188e0-59f9-49b4-9608-0b21d28749eb
+
+
