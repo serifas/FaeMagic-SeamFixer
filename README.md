@@ -7,6 +7,7 @@ A Dalamud plugin for Final Fantasy XIV that removes visible seams on your own ch
 
 
 ::Not Guarenteed to work with tattood necks
+For detailed neck tattoos the best option (so as to not mess up the tattoo diffuse) is to disable (Blend Texture Colors)
 
 ## Install
 
