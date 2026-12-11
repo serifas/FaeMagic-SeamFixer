@@ -3,7 +3,7 @@
     "Author": "Lynie",
     "Name": "Fae Magic Seam Fixer",
     "InternalName": "FaeMagicSeamFixer",
-    "AssemblyVersion": "0.1.0.0",
+    "AssemblyVersion": "0.1.2.3",
     "Description": "Select two meshes directly on your own character and blend normals, tangents, diffuse and normal map texels across the seam. Applied through a Penumbra temporary mod.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/serifas/FaeMagic-SeamFixer",
